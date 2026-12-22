@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe43261183503056000196550010000349571578547109" versao="4.00">
+    <ide><cUF>43</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>34957</nNF><dhEmi>2026-11-16T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>83503056000196</CNPJ><xNome>INTERRUPTOR BRASIL IND LTDA</xNome><enderEmit><UF>RS</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>Interruptor simples 10A</xProd><NCM>85365090</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>89.0000</qCom><vUnCom>7.90</vUnCom><vProd>703.10</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>703.10</vBC><pICMS>12.00</pICMS><vICMS>84.37</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>703.10</vBC><vICMS>84.37</vICMS><vProd>703.10</vProd><vNF>703.10</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>43261183503056000196550010000349571578547109</chNFe><dhRecbto>2026-11-16T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

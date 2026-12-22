@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe33261192832764000161550010000273421634813535" versao="4.00">
+    <ide><cUF>33</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>27342</nNF><dhEmi>2026-11-20T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>92832764000161</CNPJ><xNome>TONER PRINT SUPRIMENTOS LTDA</xNome><enderEmit><UF>RJ</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>Toner HP 85A compativel</xProd><NCM>84439933</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>5.0000</qCom><vUnCom>119.00</vUnCom><vProd>595.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>595.00</vBC><pICMS>12.00</pICMS><vICMS>71.40</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>595.00</vBC><vICMS>71.40</vICMS><vProd>595.00</vProd><vNF>595.00</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>33261192832764000161550010000273421634813535</chNFe><dhRecbto>2026-11-20T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

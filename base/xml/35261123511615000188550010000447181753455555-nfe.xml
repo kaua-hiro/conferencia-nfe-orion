@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe35261123511615000188550010000447181753455555" versao="4.00">
+    <ide><cUF>35</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>44718</nNF><dhEmi>2026-11-07T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>23511615000188</CNPJ><xNome>CONDUTA TUBOS E CONEXOES LTDA</xNome><enderEmit><UF>SP</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>Eletroduto PVC 3/4 3m</xProd><NCM>39172300</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>100.0000</qCom><vUnCom>9.80</vUnCom><vProd>980.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>980.00</vBC><pICMS>18.00</pICMS><vICMS>176.40</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>980.00</vBC><vICMS>176.40</vICMS><vProd>980.00</vProd><vNF>980.00</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>35261123511615000188550010000447181753455555</chNFe><dhRecbto>2026-11-07T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

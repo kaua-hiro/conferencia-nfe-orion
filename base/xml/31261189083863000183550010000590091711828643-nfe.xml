@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe31261189083863000183550010000590091711828643" versao="4.00">
+    <ide><cUF>31</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>59009</nNF><dhEmi>2026-11-07T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>89083863000183</CNPJ><xNome>LUMINAR ILUMINACAO S.A.</xNome><enderEmit><UF>MG</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>Refletor LED 100W</xProd><NCM>94054090</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>104.0000</qCom><vUnCom>143.00</vUnCom><vProd>14872.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>14872.00</vBC><pICMS>12.00</pICMS><vICMS>1784.64</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>14872.00</vBC><vICMS>1784.64</vICMS><vProd>14872.00</vProd><vNF>14872.00</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>31261189083863000183550010000590091711828643</chNFe><dhRecbto>2026-11-07T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

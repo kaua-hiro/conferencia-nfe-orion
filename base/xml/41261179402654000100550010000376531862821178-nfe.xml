@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe41261179402654000100550010000376531862821178" versao="4.00">
+    <ide><cUF>41</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>37653</nNF><dhEmi>2026-11-05T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>79402654000100</CNPJ><xNome>PROTEGE DISJUNTORES LTDA</xNome><enderEmit><UF>PR</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>DR tetrapolar 40A</xProd><NCM>85362000</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>88.0000</qCom><vUnCom>189.00</vUnCom><vProd>16632.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>16632.00</vBC><pICMS>12.00</pICMS><vICMS>1995.84</vICMS></ICMS00></ICMS></imposto></det>
+      <det nItem="2"><prod><cProd>1002</cProd><xProd>Disjuntor tripolar 63A</xProd><NCM>85362000</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>68.0000</qCom><vUnCom>132.50</vUnCom><vProd>9010.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>9010.00</vBC><pICMS>12.00</pICMS><vICMS>1081.20</vICMS></ICMS00></ICMS></imposto></det>
+      <det nItem="3"><prod><cProd>1003</cProd><xProd>Disjuntor bipolar 32A</xProd><NCM>85362000</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>55.0000</qCom><vUnCom>48.70</vUnCom><vProd>2678.50</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>2678.50</vBC><pICMS>12.00</pICMS><vICMS>321.42</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>28320.50</vBC><vICMS>3398.46</vICMS><vProd>28320.50</vProd><vNF>28320.50</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>41261179402654000100550010000376531862821178</chNFe><dhRecbto>2026-11-05T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

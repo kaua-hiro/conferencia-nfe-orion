@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe31261189083863000183550010000415711714986111" versao="4.00">
+    <ide><cUF>31</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>41571</nNF><dhEmi>2026-11-04T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>89083863000183</CNPJ><xNome>LUMINAR ILUMINACAO S.A.</xNome><enderEmit><UF>MG</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>Luminaria LED 40W</xProd><NCM>94054090</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>109.0000</qCom><vUnCom>87.40</vUnCom><vProd>9526.60</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>9526.60</vBC><pICMS>12.00</pICMS><vICMS>1143.19</vICMS></ICMS00></ICMS></imposto></det>
+      <det nItem="2"><prod><cProd>1002</cProd><xProd>Refletor LED 100W</xProd><NCM>94054090</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>13.0000</qCom><vUnCom>143.00</vUnCom><vProd>1859.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>1859.00</vBC><pICMS>12.00</pICMS><vICMS>223.08</vICMS></ICMS00></ICMS></imposto></det>
+      <det nItem="3"><prod><cProd>1003</cProd><xProd>Painel LED 24W embutir</xProd><NCM>94054090</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>102.0000</qCom><vUnCom>62.90</vUnCom><vProd>6415.80</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>6415.80</vBC><pICMS>12.00</pICMS><vICMS>769.90</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>17801.40</vBC><vICMS>2136.17</vICMS><vProd>17801.40</vProd><vNF>17801.40</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>31261189083863000183550010000415711714986111</chNFe><dhRecbto>2026-11-04T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

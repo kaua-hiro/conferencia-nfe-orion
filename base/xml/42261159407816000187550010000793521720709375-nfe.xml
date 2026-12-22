@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe42261159407816000187550010000793521720709375" versao="4.00">
+    <ide><cUF>42</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>79352</nNF><dhEmi>2026-11-17T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>59407816000187</CNPJ><xNome>VOLTAGE COMPONENTES ELETRICOS LTDA</xNome><enderEmit><UF>SC</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>Contator tripolar 25A</xProd><NCM>85364900</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>92.0000</qCom><vUnCom>156.00</vUnCom><vProd>14352.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>14352.00</vBC><pICMS>12.00</pICMS><vICMS>1722.24</vICMS></ICMS00></ICMS></imposto></det>
+      <det nItem="2"><prod><cProd>1002</cProd><xProd>Rele termico 18-25A</xProd><NCM>85364900</NCM><CFOP>6102</CFOP><uCom>UN</uCom><qCom>118.0000</qCom><vUnCom>98.40</vUnCom><vProd>11611.20</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>11611.20</vBC><pICMS>12.00</pICMS><vICMS>1393.34</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>25963.20</vBC><vICMS>3115.58</vICMS><vProd>25963.20</vProd><vNF>25963.20</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>42261159407816000187550010000793521720709375</chNFe><dhRecbto>2026-11-17T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

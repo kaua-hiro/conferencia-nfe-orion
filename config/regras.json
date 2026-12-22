@@ -1,0 +1,46 @@
+{
+  "_comentario": "Parâmetros da conferência. Para outro cliente, ajuste este arquivo; o código não muda.",
+  "cliente": {
+    "nome": "Alfa Distribuidora de Materiais Elétricos Ltda",
+    "nome_curto": "Alfa Distribuidora",
+    "cnpj": "10.433.218/0001-93",
+    "uf": "SP",
+    "erp": "TOTVS Protheus"
+  },
+  "competencia": "2026-11",
+  "tolerancia_reais": "0.01",
+  "cfop_revenda": ["1102", "2102", "1403", "2403"],
+  "cfop_uso_consumo": ["1556", "2556", "1407", "2407"],
+  "cfop_ativo_ciap": ["1551", "2551", "1406", "2406"],
+  "parcelas_ciap": 48,
+  "conta_esperada_por_cfop": {
+    "1102": "1.1.4", "2102": "1.1.4", "1403": "1.1.4", "2403": "1.1.4",
+    "1556": "3.1.02", "2556": "3.1.02", "1407": "3.1.02", "2407": "3.1.02",
+    "1551": "1.2.3", "2551": "1.2.3", "1406": "1.2.3", "2406": "1.2.3"
+  },
+  "ncm_perfil_revenda": {
+    "_comentario": "Capítulos/posições de NCM que a Alfa revende (materiais elétricos, iluminação, tubos e conduítes).",
+    "prefixos": ["85", "94", "39"]
+  },
+  "aliquota_interna": { "SP": "18" },
+  "aliquota_interestadual": {
+    "_comentario": "Resolução do Senado 22/1989: 7% de S/SE (exceto ES) para N/NE/CO/ES; 12% nos demais casos. 4% para importados (Res. 13/2012).",
+    "uf_sul_sudeste_exceto_es": ["SP", "RJ", "MG", "PR", "SC", "RS"],
+    "padrao": "12",
+    "sul_sudeste_para_demais": "7",
+    "importado": "4",
+    "origens_importado": ["1", "2", "3", "8"]
+  },
+  "custos": {
+    "notas_por_mes": 1200,
+    "minutos_por_nota_manual": 6,
+    "custo_hora": "70",
+    "percentual_excecoes": "0.10",
+    "minutos_por_excecao": 10,
+    "percentual_amostra_ok": "0.02",
+    "minutos_por_amostra": 3,
+    "horas_operacao_mes": 2,
+    "percentual_excecoes_pessimista": "0.25",
+    "auto_infracao_2025": "210000"
+  }
+}

@@ -1,0 +1,5 @@
+# dados fiscais: preservar os bytes originais
+base/** -text
+*.xlsx binary
+*.pdf binary
+*.woff2 binary

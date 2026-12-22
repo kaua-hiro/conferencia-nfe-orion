@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe35261123511615000188550010000806861872251563" versao="4.00">
+    <ide><cUF>35</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>80686</nNF><dhEmi>2026-11-09T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>23511615000188</CNPJ><xNome>CONDUTA TUBOS E CONEXOES LTDA</xNome><enderEmit><UF>SP</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>Eletroduto PVC 3/4 3m</xProd><NCM>39172300</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>56.0000</qCom><vUnCom>9.80</vUnCom><vProd>548.80</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>548.80</vBC><pICMS>18.00</pICMS><vICMS>98.78</vICMS></ICMS00></ICMS></imposto></det>
+      <det nItem="2"><prod><cProd>1002</cProd><xProd>Curva PVC 90 3/4</xProd><NCM>39174090</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>90.0000</qCom><vUnCom>2.10</vUnCom><vProd>189.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>189.00</vBC><pICMS>18.00</pICMS><vICMS>34.02</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>737.80</vBC><vICMS>132.80</vICMS><vProd>737.80</vProd><vNF>737.80</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>35261123511615000188550010000806861872251563</chNFe><dhRecbto>2026-11-09T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

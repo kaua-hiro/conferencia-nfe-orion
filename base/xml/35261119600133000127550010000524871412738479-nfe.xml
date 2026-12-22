@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe><infNFe Id="NFe35261119600133000127550010000524871412738479" versao="4.00">
+    <ide><cUF>35</cUF><natOp>VENDA DE MERCADORIA</natOp><mod>55</mod><serie>1</serie><nNF>52487</nNF><dhEmi>2026-11-22T09:30:00-03:00</dhEmi><tpNF>1</tpNF></ide>
+    <emit><CNPJ>19600133000127</CNPJ><xNome>ELETROCABOS INDUSTRIA E COMERCIO LTDA</xNome><enderEmit><UF>SP</UF></enderEmit></emit>
+    <dest><CNPJ>10433218000193</CNPJ><xNome>ALFA DISTRIBUIDORA DE MATERIAIS ELETRICOS LTDA</xNome><enderDest><UF>SP</UF></enderDest></dest>
+      <det nItem="1"><prod><cProd>1001</cProd><xProd>Cabo flexivel 2,5mm 100m</xProd><NCM>85444900</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>51.0000</qCom><vUnCom>189.90</vUnCom><vProd>9684.90</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>9684.90</vBC><pICMS>18.00</pICMS><vICMS>1743.28</vICMS></ICMS00></ICMS></imposto></det>
+      <det nItem="2"><prod><cProd>1002</cProd><xProd>Cabo PP 3x1,5mm 50m</xProd><NCM>85444900</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>117.0000</qCom><vUnCom>215.00</vUnCom><vProd>25155.00</vProd></prod>
+        <imposto><ICMS><ICMS00><orig>0</orig><CST>00</CST><modBC>3</modBC><vBC>25155.00</vBC><pICMS>18.00</pICMS><vICMS>4527.90</vICMS></ICMS00></ICMS></imposto></det>
+    <total><ICMSTot><vBC>34839.90</vBC><vICMS>6271.18</vICMS><vProd>34839.90</vProd><vNF>34839.90</vNF></ICMSTot></total>
+  </infNFe></NFe>
+  <protNFe versao="4.00"><infProt><chNFe>35261119600133000127550010000524871412738479</chNFe><dhRecbto>2026-11-22T09:31:12-03:00</dhRecbto><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>
