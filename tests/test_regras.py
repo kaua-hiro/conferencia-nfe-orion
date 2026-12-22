@@ -257,3 +257,19 @@ def test_xml_corrompido_vira_divergencia_e_nao_derruba_a_execucao(tmp_path):
     r = executar(base, CFG)
     assert "XML_ILEGIVEL" in {d.tipo for d in r.divergencias}
     assert r.leitura_xml.arquivos_repetidos == ("copia.xml",)
+    assert len(r.cruzamento.notas) == 20
+
+
+def test_relatorios_gerados_sem_divergencias(tmp_path):
+    from datetime import datetime
+    from nfe.conferencia import Resultado
+    from nfe.ganho import estimar
+    from nfe.leitor_xml import ResultadoLeituraXML
+    from nfe.painel import gerar_painel
+    from nfe.relatorio import gerar_csv, gerar_xlsx
+    cz = cruzar((nota(),), (lanc(),))
+    r = Resultado(CFG, datetime(2026, 12, 1), ResultadoLeituraXML(cz.notas, 1, (), ()), cz, [],
+                  conciliar(cz, [], CFG), [], [], [], estimar(CFG.custos))
+    assert gerar_xlsx(r, tmp_path / "r.xlsx").stat().st_size > 0
+    assert gerar_csv(r, tmp_path / "r.csv").read_text(encoding="utf-8-sig").count("\n") == 1
+    assert "não encontrou problemas" in gerar_painel(r, tmp_path / "p.html").read_text(encoding="utf-8")
